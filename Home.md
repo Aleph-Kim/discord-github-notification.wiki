@@ -1,4 +1,4 @@
-## 프로젝트 이름: 🛎️ Discord Github Notification
+## 🛎️ Discord Github Notification
 
 ### 프로젝트 설명
 이 프로젝트는 GitHub Action을 통해 GitHub에서 발생하는 다양한 이벤트(예: Pull Request 생성, 이슈 생성 등)를 Discord 채널 알림으로 전송하는 프로세스를 단순화해주는 서비스입니다.    
